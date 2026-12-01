@@ -1,5 +1,7 @@
 # 贪吃蛇 · Neon Snake
 
+🎮 **在线试玩**：<https://i-int.github.io/snake/>
+
 一个零依赖的霓虹风贪吃蛇小游戏。直接用浏览器打开 `index.html` 即可游玩，无需安装或构建。
 
 ## 操作
